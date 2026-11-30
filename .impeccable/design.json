@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T19:32:37.505Z",
+  "title": "Design System: Awaaz",
+  "extensions": {
+    "colorMeta": {
+      "oxide": {
+        "role": "primary",
+        "displayName": "Red Oxide",
+        "canonical": "oklch(40.2% 0.114 32)",
+        "tonalRamp": [
+          "oklch(18% 0.053 32)",
+          "oklch(28% 0.070 32)",
+          "oklch(38% 0.086 32)",
+          "oklch(50% 0.106 32)",
+          "oklch(62% 0.103 32)",
+          "oklch(74% 0.083 32)",
+          "oklch(85% 0.065 32)",
+          "oklch(95% 0.048 32)"
+        ]
+      },
+      "oxide-deep": {
+        "role": "primary",
+        "displayName": "Deep Oxide",
+        "canonical": "oklch(33.0% 0.093 32)",
+        "tonalRamp": [
+          "oklch(18% 0.043 32)",
+          "oklch(28% 0.057 32)",
+          "oklch(38% 0.070 32)",
+          "oklch(50% 0.086 32)",
+          "oklch(62% 0.084 32)",
+          "oklch(74% 0.067 32)",
+          "oklch(85% 0.053 32)",
+          "oklch(95% 0.039 32)"
+        ]
+      },
+      "oxide-soft": {
+        "role": "primary",
+        "displayName": "Soft Oxide",
+        "canonical": "oklch(55.3% 0.103 32)",
+        "tonalRamp": [
+          "oklch(18% 0.048 32)",
+          "oklch(28% 0.063 32)",
+          "oklch(38% 0.078 32)",
+          "oklch(50% 0.096 32)",
+          "oklch(62% 0.093 32)",
+          "oklch(74% 0.075 32)",
+          "oklch(85% 0.058 32)",
+          "oklch(95% 0.043 32)"
+        ]
+      },
+      "turmeric": {
+        "role": "secondary",
+        "displayName": "Turmeric",
+        "canonical": "oklch(76.2% 0.155 76)",
+        "tonalRamp": [
+          "oklch(18% 0.071 76)",
+          "oklch(28% 0.094 76)",
+          "oklch(38% 0.116 76)",
+          "oklch(50% 0.144 76)",
+          "oklch(62% 0.139 76)",
+          "oklch(74% 0.112 76)",
+          "oklch(85% 0.087 76)",
+          "oklch(95% 0.065 76)"
+        ]
+      },
+      "turmeric-soft": {
+        "role": "secondary",
+        "displayName": "Turmeric Tint",
+        "canonical": "oklch(91.8% 0.069 88)",
+        "tonalRamp": [
+          "oklch(18% 0.032 88)",
+          "oklch(28% 0.042 88)",
+          "oklch(38% 0.052 88)",
+          "oklch(50% 0.064 88)",
+          "oklch(62% 0.062 88)",
+          "oklch(74% 0.050 88)",
+          "oklch(85% 0.039 88)",
+          "oklch(95% 0.029 88)"
+        ]
+      },
+      "turmeric-ink": {
+        "role": "secondary",
+        "displayName": "Turmeric Ink",
+        "canonical": "oklch(46.7% 0.099 74)",
+        "tonalRamp": [
+          "oklch(18% 0.046 74)",
+          "oklch(28% 0.060 74)",
+          "oklch(38% 0.074 74)",
+          "oklch(50% 0.092 74)",
+          "oklch(62% 0.089 74)",
+          "oklch(74% 0.071 74)",
+          "oklch(85% 0.056 74)",
+          "oklch(95% 0.041 74)"
+        ]
+      },
+      "indigo": {
+        "role": "tertiary",
+        "displayName": "Indigo",
+        "canonical": "oklch(33.6% 0.109 270)",
+        "tonalRamp": [
+          "oklch(18% 0.050 270)",
+          "oklch(28% 0.066 270)",
+          "oklch(38% 0.082 270)",
+          "oklch(50% 0.101 270)",
+          "oklch(62% 0.098 270)",
+          "oklch(74% 0.079 270)",
+          "oklch(85% 0.061 270)",
+          "oklch(95% 0.045 270)"
+        ]
+      },
+      "indigo-soft": {
+        "role": "tertiary",
+        "displayName": "Indigo Tint",
+        "canonical": "oklch(91.7% 0.021 274)",
+        "tonalRamp": [
+          "oklch(18% 0.010 274)",
+          "oklch(28% 0.013 274)",
+          "oklch(38% 0.016 274)",
+          "oklch(50% 0.019 274)",
+          "oklch(62% 0.019 274)",
+          "oklch(74% 0.015 274)",
+          "oklch(85% 0.012 274)",
+          "oklch(95% 0.009 274)"
+        ]
+      },
+      "leaf": {
+        "role": "tertiary",
+        "displayName": "Leaf",
+        "canonical": "oklch(52.0% 0.105 153)",
+        "tonalRamp": [
+          "oklch(18% 0.049 153)",
+          "oklch(28% 0.064 153)",
+          "oklch(38% 0.079 153)",
+          "oklch(50% 0.098 153)",
+          "oklch(62% 0.094 153)",
+          "oklch(74% 0.076 153)",
+          "oklch(85% 0.059 153)",
+          "oklch(95% 0.044 153)"
+        ]
+      },
+      "leaf-soft": {
+        "role": "tertiary",
+        "displayName": "Leaf Tint",
+        "canonical": "oklch(92.8% 0.024 151)",
+        "tonalRamp": [
+          "oklch(18% 0.011 151)",
+          "oklch(28% 0.015 151)",
+          "oklch(38% 0.018 151)",
+          "oklch(50% 0.023 151)",
+          "oklch(62% 0.022 151)",
+          "oklch(74% 0.018 151)",
+          "oklch(85% 0.014 151)",
+          "oklch(95% 0.010 151)"
+        ]
+      },
+      "kumkum": {
+        "role": "tertiary",
+        "displayName": "Kumkum",
+        "canonical": "oklch(51.1% 0.173 31)",
+        "tonalRamp": [
+          "oklch(18% 0.080 31)",
+          "oklch(28% 0.105 31)",
+          "oklch(38% 0.130 31)",
+          "oklch(50% 0.160 31)",
+          "oklch(62% 0.155 31)",
+          "oklch(74% 0.125 31)",
+          "oklch(85% 0.097 31)",
+          "oklch(95% 0.072 31)"
+        ]
+      },
+      "kumkum-soft": {
+        "role": "tertiary",
+        "displayName": "Kumkum Tint",
+        "canonical": "oklch(91.4% 0.030 33)",
+        "tonalRamp": [
+          "oklch(18% 0.014 33)",
+          "oklch(28% 0.018 33)",
+          "oklch(38% 0.023 33)",
+          "oklch(50% 0.028 33)",
+          "oklch(62% 0.027 33)",
+          "oklch(74% 0.022 33)",
+          "oklch(85% 0.017 33)",
+          "oklch(95% 0.013 33)"
+        ]
+      },
+      "lime": {
+        "role": "neutral",
+        "displayName": "Limewash",
+        "canonical": "oklch(95.6% 0.011 85)",
+        "tonalRamp": [
+          "oklch(18% 0.005 85)",
+          "oklch(28% 0.007 85)",
+          "oklch(38% 0.009 85)",
+          "oklch(50% 0.011 85)",
+          "oklch(62% 0.010 85)",
+          "oklch(74% 0.008 85)",
+          "oklch(85% 0.006 85)",
+          "oklch(95% 0.005 85)"
+        ]
+      },
+      "lime-sunk": {
+        "role": "neutral",
+        "displayName": "Sunk Limewash",
+        "canonical": "oklch(91.4% 0.020 85)",
+        "tonalRamp": [
+          "oklch(18% 0.009 85)",
+          "oklch(28% 0.012 85)",
+          "oklch(38% 0.015 85)",
+          "oklch(50% 0.019 85)",
+          "oklch(62% 0.018 85)",
+          "oklch(74% 0.015 85)",
+          "oklch(85% 0.011 85)",
+          "oklch(95% 0.008 85)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(99.4% 0.007 89)",
+        "tonalRamp": [
+          "oklch(18% 0.003 89)",
+          "oklch(28% 0.004 89)",
+          "oklch(38% 0.005 89)",
+          "oklch(50% 0.006 89)",
+          "oklch(62% 0.006 89)",
+          "oklch(74% 0.005 89)",
+          "oklch(85% 0.004 89)",
+          "oklch(95% 0.003 89)"
+        ]
+      },
+      "rice": {
+        "role": "neutral",
+        "displayName": "Rice",
+        "canonical": "oklch(95.9% 0.014 85)",
+        "tonalRamp": [
+          "oklch(18% 0.007 85)",
+          "oklch(28% 0.009 85)",
+          "oklch(38% 0.011 85)",
+          "oklch(50% 0.013 85)",
+          "oklch(62% 0.013 85)",
+          "oklch(74% 0.010 85)",
+          "oklch(85% 0.008 85)",
+          "oklch(95% 0.006 85)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "oklch(85.8% 0.027 82)",
+        "tonalRamp": [
+          "oklch(18% 0.012 82)",
+          "oklch(28% 0.016 82)",
+          "oklch(38% 0.020 82)",
+          "oklch(50% 0.025 82)",
+          "oklch(62% 0.024 82)",
+          "oklch(74% 0.019 82)",
+          "oklch(85% 0.015 82)",
+          "oklch(95% 0.011 82)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(23.7% 0.028 41)",
+        "tonalRamp": [
+          "oklch(18% 0.013 41)",
+          "oklch(28% 0.017 41)",
+          "oklch(38% 0.021 41)",
+          "oklch(50% 0.026 41)",
+          "oklch(62% 0.025 41)",
+          "oklch(74% 0.020 41)",
+          "oklch(85% 0.016 41)",
+          "oklch(95% 0.012 41)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "oklch(40.0% 0.039 45)",
+        "tonalRamp": [
+          "oklch(18% 0.018 45)",
+          "oklch(28% 0.024 45)",
+          "oklch(38% 0.030 45)",
+          "oklch(50% 0.037 45)",
+          "oklch(62% 0.035 45)",
+          "oklch(74% 0.029 45)",
+          "oklch(85% 0.022 45)",
+          "oklch(95% 0.016 45)"
+        ]
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Faint Ink",
+        "canonical": "oklch(52.7% 0.037 50)",
+        "tonalRamp": [
+          "oklch(18% 0.017 50)",
+          "oklch(28% 0.022 50)",
+          "oklch(38% 0.028 50)",
+          "oklch(50% 0.034 50)",
+          "oklch(62% 0.033 50)",
+          "oklch(74% 0.027 50)",
+          "oklch(85% 0.021 50)",
+          "oklch(95% 0.015 50)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Numeral 56",
+        "purpose": "The complaint number on the registered card and the people count in the map panel. Numbers only."
+      },
+      "numeral-40": {
+        "displayName": "Numeral 40",
+        "purpose": "The people count beside the people dots and the officer totals."
+      },
+      "numeral-34": {
+        "displayName": "Numeral 34",
+        "purpose": "The reliability score."
+      },
+      "numeral-30": {
+        "displayName": "Numeral 30",
+        "purpose": "Complaint codes in My complaints."
+      },
+      "numeral-26": {
+        "displayName": "Numeral 26",
+        "purpose": "The docked people count, queue rank and queue people count."
+      },
+      "numeral-24": {
+        "displayName": "Numeral 24",
+        "purpose": "Counts in the map list."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The spoken prompt on the home screen."
+      },
+      "page-title": {
+        "displayName": "Page Title",
+        "purpose": "Map and officer page titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "The Is this right? decision card."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "The map detail title and the nav wordmark."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The full-size mic label and map panel stat values."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "56px confirm buttons and the registered card header bar."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Chat bubbles, field values, inputs, send, see-on-map and the compact mic label."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "List item titles, 48px buttons and the Was it really fixed? question."
+      },
+      "body-xs": {
+        "displayName": "Body Extra-small",
+        "purpose": "Supporting copy, language pill, type-instead link, full-size mic sub-line, score label."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Meta lines, example and or-say hints, English sub-lines under body text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, stat captions, compact mic sub-line, English sub-line under a 15-17px label."
+      },
+      "label-sm": {
+        "displayName": "Label Small",
+        "purpose": "Status badges, demo tag, column heads, step English sub-line, people caption under a numeral."
+      },
+      "micro": {
+        "displayName": "Micro",
+        "purpose": "English nav word on phones, the status line under the officer kolam, people under map list counts."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The kolam line drawing itself."
+      },
+      {
+        "name": "kolam-draw",
+        "value": "1.1s ease-out-expo, stroke-dashoffset 1 to 0",
+        "purpose": "Outward pass when the complaint advances a step."
+      },
+      {
+        "name": "kolam-close",
+        "value": "1.6s ease-out-expo, 0.15s delay",
+        "purpose": "Return pass when the citizen confirms the fix; the loop closes in leaf."
+      },
+      {
+        "name": "mic-breathe",
+        "value": "2.4s ease-in-out infinite, scale 1.06 at 50%",
+        "purpose": "The idle full-size mic invites a tap."
+      },
+      {
+        "name": "mic-state",
+        "value": "300ms ease-out on transform and background-color; ring scale 100ms",
+        "purpose": "Mic colour change between states; the ring follows the voice level."
+      },
+      {
+        "name": "count-bump",
+        "value": "scale 1.1, 500ms ease-out",
+        "purpose": "The people numeral after a Me too."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Kolam shows finished with no draw; the mic does not breathe."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Oxide action that registers or confirms; local label first.",
+      "html": "<button class=\"ds-btn-primary\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg>हाँ, सही है</button>",
+      "css": ".ds-btn-primary { font-family: var(--font-sans, 'Anek Latin', 'Anek Devanagari', system-ui, sans-serif); display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 56px; padding: 0 24px; background: var(--color-oxide, #7a2a1d); color: var(--color-rice, #f6f1e7); border: none; border-radius: 8px; font-size: 18px; font-weight: 700; cursor: pointer; transition: background-color 150ms; } .ds-btn-primary:hover { background: var(--color-oxide-deep, #5c1e14); } .ds-btn-primary:focus-visible { outline: 3px solid var(--color-turmeric, #e9a21a); outline-offset: 2px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "The second choice beside a primary, such as \"nahi, badlo\".",
+      "html": "<button class=\"ds-btn-outline\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg>नहीं, बदलो</button>",
+      "css": ".ds-btn-outline { font-family: var(--font-sans, 'Anek Latin', 'Anek Devanagari', system-ui, sans-serif); display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 56px; padding: 0 24px; background: var(--color-paper, #fffdf8); color: var(--color-oxide, #7a2a1d); border: 2px solid var(--color-oxide, #7a2a1d); border-radius: 8px; font-size: 18px; font-weight: 700; cursor: pointer; transition: background-color 150ms; } .ds-btn-outline:hover { background: rgb(122 42 29 / 0.05); } .ds-btn-outline:focus-visible { outline: 3px solid var(--color-turmeric, #e9a21a); outline-offset: 2px; }"
+    },
+    {
+      "name": "Listen Button",
+      "kind": "button",
+      "refersTo": "button-listen",
+      "description": "Anything that makes Awaaz speak is indigo.",
+      "html": "<button class=\"ds-btn-listen\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 9v6h4l5 4V5L8 9H4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12\"/></svg>सुनें · Listen</button>",
+      "css": ".ds-btn-listen { font-family: var(--font-sans, 'Anek Latin', 'Anek Devanagari', system-ui, sans-serif); display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; padding: 0 20px; background: transparent; color: var(--color-indigo, #22306e); border: 2px solid var(--color-indigo, #22306e); border-radius: 8px; font-size: 16px; font-weight: 700; cursor: pointer; transition: background-color 150ms; } .ds-btn-listen:hover { background: var(--color-indigo-soft, #dfe3f2); } .ds-btn-listen:focus-visible { outline: 3px solid var(--color-turmeric, #e9a21a); outline-offset: 2px; }"
+    },
+    {
+      "name": "Fixed Verdict Pair",
+      "kind": "custom",
+      "refersTo": "button-confirm-fixed",
+      "description": "The citizen's answer to \"Was it really fixed?\": leaf closes the loop, kumkum reopens.",
+      "html": "<div class=\"ds-verdict\"><p class=\"ds-verdict-q\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 9v6h4l5 4V5L8 9H4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12\"/></svg><span>अधिकारी ने कहा काम हो गया। क्या सच में हुआ?<small>The officer says it's done. Is it really fixed?</small></span></p><div class=\"ds-verdict-row\"><button class=\"ds-verdict-yes\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg>हाँ, हो गया</button><button class=\"ds-verdict-no\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg>काम नहीं हुआ</button></div></div>",
+      "css": ".ds-verdict { font-family: var(--font-sans, 'Anek Latin', 'Anek Devanagari', system-ui, sans-serif); background: var(--color-indigo, #22306e); color: var(--color-rice, #f6f1e7); border-radius: 8px; padding: 14px; max-width: 360px; } .ds-verdict-q { display: flex; gap: 8px; margin: 0; font-size: 16px; font-weight: 600; line-height: 1.375; } .ds-verdict-q svg { color: var(--color-turmeric, #e9a21a); flex-shrink: 0; margin-top: 2px; } .ds-verdict-q small { display: block; font-size: 13px; font-weight: 400; opacity: 0.8; margin-top: 2px; } .ds-verdict-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; } .ds-verdict-yes, .ds-verdict-no { font: inherit; display: flex; align-items: center; justify-content: center; gap: 6px; height: 48px; border: none; border-radius: 6px; font-size: 16px; font-weight: 700; color: var(--color-rice, #f6f1e7); cursor: pointer; } .ds-verdict-yes { background: var(--color-leaf, #2f7a4b); } .ds-verdict-no { background: var(--color-kumkum, #b42f1c); } .ds-verdict-yes:hover, .ds-verdict-no:hover { filter: brightness(1.1); } .ds-verdict-yes:focus-visible, .ds-verdict-no:focus-visible { outline: 3px solid var(--color-turmeric, #e9a21a); outline-offset: 2px; }"
+    },
+    {
+      "name": "Mic",
+      "kind": "button",
+      "refersTo": "button-voice",
+      "description": "The primary voice action: turmeric at rest, kumkum while listening, indigo while Awaaz speaks. 152px below 640px, 176px from 640px up.",
+      "html": "<div class=\"ds-mic\"><span class=\"ds-mic-wrap\"><span class=\"ds-mic-ring\"></span><button class=\"ds-mic-btn\" aria-label=\"Tap and speak\"><svg viewBox=\"0 0 24 24\" width=\"76\" height=\"76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM6 11a6 6 0 0 0 12 0M12 17v4M9 21h6\"/></svg></button></span><p class=\"ds-mic-label\">दबाइए और बोलिए</p><p class=\"ds-mic-sub\">Tap and speak</p></div>",
+      "css": ".ds-mic { font-family: var(--font-sans, 'Anek Latin', 'Anek Devanagari', system-ui, sans-serif); display: flex; flex-direction: column; align-items: center; gap: 20px; } .ds-mic-wrap { position: relative; } .ds-mic-ring { position: absolute; inset: 0; border: 3px solid var(--color-turmeric, #e9a21a); border-radius: 9999px; transform: scale(1.12); } .ds-mic-btn { position: relative; display: flex; align-items: center; justify-content: center; width: 152px; height: 152px; border: none; border-radius: 9999px; background: var(--color-turmeric, #e9a21a); color: var(--color-indigo, #22306e); cursor: pointer; transition: transform 300ms ease-out, background-color 300ms ease-out; animation: ds-breathe 2.4s ease-in-out infinite; } .ds-mic-btn:active { transform: scale(0.95); } .ds-mic-btn:focus-visible { outline: 3px solid var(--color-turmeric, #e9a21a); outline-offset: 2px; } .ds-mic-label { margin: 0; font-size: 20px; font-weight: 700; color: var(--color-indigo, #22306e); } .ds-mic-sub { margin: -16px 0 0; font-size: 15px; color: var(--color-ink-soft, #5a4136); } @media (min-width: 640px) { .ds-mic-btn { width: 176px; height: 176px; } } @keyframes ds-breathe { 50% { transform: scale(1.06); } } @media (prefers-reduced-motion: reduce) { .ds-mic-btn { animation: none; } }"
+    },
+    {
+      "name": "Status Badges",
+      "kind": "chip",
+      "refersTo": "badge-open",
+      "description": "Tint field with full-strength text; one pigment per status.",
+      "html": "<div class=\"ds-badges\"><span class=\"ds-badge ds-badge-open\">Open</span><span class=\"ds-badge ds-badge-esc\">Escalated</span><span class=\"ds-badge ds-badge-wait\">Awaiting resident confirmation</span><span class=\"ds-badge ds-badge-fixed\">Verified fixed</span></div>",
+      "css": ".ds-badges { font-family: var(--font-sans, 'Anek Latin', 'Anek Devanagari', system-ui, sans-serif); display: flex; flex-wrap: wrap; gap: 8px; } .ds-badge { display: inline-block; padding: 4px 10px; border-radius: 9999px; font-size: 12px; font-weight: 700; } .ds-badge-open { background: var(--color-kumkum-soft, #f6dcd6); color: var(--color-kumkum, #b42f1c); } .ds-badge-esc { background: var(--color-turmeric-soft, #f7e2b0); color: var(--color-turmeric-ink, #7a5000); } .ds-badge-wait { background: var(--color-indigo-soft, #dfe3f2); color: var(--color-indigo, #22306e); } .ds-badge-fixed { background: var(--color-leaf-soft, #dcecdf); color: var(--color-leaf, #2f7a4b); }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input-text",
+      "description": "The typing fallback; oxide border on focus, no glow.",
+      "html": "<form class=\"ds-input-row\"><input class=\"ds-input\" placeholder=\"यहाँ लिखिए…\" /><button type=\"button\" class=\"ds-input-send\">भेजें</button></form>",
+      "css": ".ds-input-row { font-family: var(--font-sans, 'Anek Latin', 'Anek Devanagari', system-ui, sans-serif); display: flex; gap: 8px; max-width: 400px; } .ds-input { font: inherit; flex: 1; min-width: 0; padding: 12px; font-size: 17px; background: var(--color-paper, #fffdf8); color: var(--color-ink, #2a1a14); border: 2px solid var(--color-rule, #d9cfbd); border-radius: 8px; } .ds-input::placeholder { color: var(--color-ink-faint, #7d6558); } .ds-input:focus { outline: none; border-color: var(--color-oxide, #7a2a1d); } .ds-input-send { font: inherit; padding: 0 20px; font-size: 17px; font-weight: 700; background: var(--color-oxide, #7a2a1d); color: var(--color-rice, #f6f1e7); border: none; border-radius: 8px; cursor: pointer; } .ds-input-send:hover { background: var(--color-oxide-deep, #5c1e14); }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-header",
+      "description": "Sticky oxide header; each item a local word over an English word.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-nav-brand\" href=\"#\"><svg viewBox=\"0 0 40 24\" width=\"40\" height=\"24\" aria-hidden=\"true\"><path d=\"M8 6 A6.3 6 0 0 0 8 18 C15 18 13 6 20 6 C27 6 25 18 32 18 A6.3 6 0 0 0 32 6 C25 6 27 18 20 18 C13 18 15 6 8 6\" fill=\"none\" stroke=\"#e9a21a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"8\" cy=\"12\" r=\"2\" fill=\"#f6f1e7\"/><circle cx=\"20\" cy=\"12\" r=\"2\" fill=\"#f6f1e7\"/><circle cx=\"32\" cy=\"12\" r=\"2\" fill=\"#f6f1e7\"/></svg>आवाज़ <span>Awaaz</span></a><nav class=\"ds-nav-links\"><a href=\"#\" class=\"ds-nav-link is-active\"><b>बोलें</b><small>Report</small></a><a href=\"#\" class=\"ds-nav-link\"><b>नक्शा</b><small>Map</small></a><a href=\"#\" class=\"ds-nav-link\"><b>अधिकारी</b><small>Officer</small></a></nav></header>",
+      "css": ".ds-nav { font-family: var(--font-sans, 'Anek Latin', 'Anek Devanagari', system-ui, sans-serif); display: flex; align-items: center; justify-content: space-between; gap: 8px; height: 56px; padding: 0 16px; background: var(--color-oxide, #7a2a1d); color: var(--color-rice, #f6f1e7); } .ds-nav-brand { display: flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; font-size: 22px; font-weight: 800; letter-spacing: -0.025em; line-height: 1; } .ds-nav-brand span { font-weight: 700; opacity: 0.9; } .ds-nav-links { display: flex; gap: 2px; } .ds-nav-link { display: flex; flex-direction: column; align-items: center; padding: 4px 10px; border-radius: 6px; line-height: 1; color: rgb(246 241 231 / 0.85); text-decoration: none; transition: background-color 150ms, color 150ms; } .ds-nav-link b { font-size: 14px; font-weight: 700; } .ds-nav-link small { font-size: 11px; font-weight: 500; opacity: 0.8; margin-top: 2px; } .ds-nav-link:hover { background: var(--color-oxide-deep, #5c1e14); color: var(--color-rice, #f6f1e7); } .ds-nav-link.is-active { background: var(--color-rice, #f6f1e7); color: var(--color-oxide, #7a2a1d); } .ds-nav-link:focus-visible { outline: 3px solid var(--color-turmeric, #e9a21a); outline-offset: 2px; }"
+    },
+    {
+      "name": "Journey Kolam",
+      "kind": "custom",
+      "description": "Signature: five dots and one line drawn to the current step on the oxide band; it closes in leaf only on the citizen's confirmation.",
+      "html": "<div class=\"ds-kolam\"><svg viewBox=\"0 0 354 60\" width=\"100%\" aria-label=\"Step 2 of 5: Check\"><g fill=\"none\" stroke=\"#f6f1e7\" stroke-opacity=\"0.3\" stroke-width=\"1.64\" stroke-linecap=\"round\" stroke-dasharray=\"1.64 7.1\"><path d=\"M25.2 51.6 C51.3 51.6 77.4 8.4 104.1 8.4 C130.3 8.4 156.4 51.6 183 51.6 C209.2 51.6 235.3 8.4 261.9 8.4 C288.1 8.4 314.2 51.6 328.8 51.6\"/></g><g fill=\"none\" stroke=\"#e9a21a\" stroke-width=\"2.73\" stroke-linecap=\"round\"><path class=\"ds-kolam-draw\" pathLength=\"1\" d=\"M25.2 8.4 A22.7 21.6 0 0 0 25.2 51.6 C55 51.6 75 8.4 101.1 8.4\"/></g><circle cx=\"25.2\" cy=\"30\" r=\"4.6\" fill=\"#f6f1e7\"/><circle cx=\"101.1\" cy=\"30\" r=\"4.6\" fill=\"#f6f1e7\"/><circle cx=\"177\" cy=\"30\" r=\"4.6\" fill=\"#f6f1e7\" fill-opacity=\"0.45\"/><circle cx=\"252.9\" cy=\"30\" r=\"4.6\" fill=\"#f6f1e7\" fill-opacity=\"0.45\"/><circle cx=\"328.8\" cy=\"30\" r=\"4.6\" fill=\"#f6f1e7\" fill-opacity=\"0.45\"/><circle cx=\"101.1\" cy=\"30\" r=\"8.6\" fill=\"none\" stroke=\"#e9a21a\" stroke-width=\"2.2\"/></svg><ol class=\"ds-kolam-labels\"><li class=\"done\"><b>बोलें</b><small>Speak</small></li><li class=\"now\"><b>जाँच</b><small>Check</small></li><li><b>दर्ज</b><small>Registered</small></li><li><b>विभाग</b><small>Department</small></li><li><b>ठीक</b><small>Fixed</small></li></ol></div>",
+      "css": ".ds-kolam { font-family: var(--font-sans, 'Anek Latin', 'Anek Devanagari', system-ui, sans-serif); background: var(--color-oxide, #7a2a1d); color: var(--color-rice, #f6f1e7); padding: 16px; max-width: 400px; } .ds-kolam svg { display: block; overflow: visible; } .ds-kolam-draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: ds-kolam 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards; } @keyframes ds-kolam { to { stroke-dashoffset: 0; } } @media (prefers-reduced-motion: reduce) { .ds-kolam-draw { animation: none; stroke-dashoffset: 0; } } .ds-kolam-labels { display: grid; grid-template-columns: repeat(5, 1fr); margin: 4px 0 0; padding: 0; list-style: none; text-align: center; line-height: 1.25; } .ds-kolam-labels li { color: rgb(246 241 231 / 0.85); } .ds-kolam-labels li.done { color: var(--color-rice, #f6f1e7); } .ds-kolam-labels li.now { color: var(--color-turmeric, #e9a21a); } .ds-kolam-labels b { display: block; font-size: 15px; font-weight: 600; } .ds-kolam-labels li.now b { font-weight: 700; } .ds-kolam-labels small { display: block; font-size: 12px; font-weight: 500; }"
+    },
+    {
+      "name": "People Count",
+      "kind": "custom",
+      "description": "Display numeral plus one dot per person; your dot is turmeric.",
+      "html": "<div class=\"ds-people\"><div class=\"ds-people-head\"><span class=\"ds-people-num\">5</span><span class=\"ds-people-label\">लोग, आपको मिलाकर<small>people, including you</small></span></div><span class=\"ds-dots\"><i></i><i></i><i></i><i></i><i class=\"you\"></i></span></div>",
+      "css": ".ds-people { font-family: var(--font-sans, 'Anek Latin', 'Anek Devanagari', system-ui, sans-serif); background: var(--color-paper, #fffdf8); border: 1px solid var(--color-rule, #d9cfbd); border-radius: 12px; padding: 16px; max-width: 320px; } .ds-people-head { display: flex; align-items: baseline; gap: 8px; } .ds-people-num { font-size: 40px; line-height: 1; font-weight: 800; font-stretch: 78%; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; color: var(--color-oxide, #7a2a1d); } .ds-people-label { font-size: 17px; font-weight: 600; color: var(--color-ink, #2a1a14); } .ds-people-label small { display: block; font-size: 13px; font-weight: 500; color: var(--color-ink-faint, #7d6558); } .ds-dots { display: inline-flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; } .ds-dots i { width: 9px; height: 9px; border-radius: 9999px; background: var(--color-oxide, #7a2a1d); } .ds-dots i.you { background: var(--color-turmeric, #e9a21a); box-shadow: 0 0 0 2px rgb(233 162 26 / 0.4); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Kolam Line",
+    "overview": "Every complaint is one unbroken kolam line looping through five dots: Speak, Check, Registered, Department, Fixed. The line draws forward as the complaint travels and closes into a loop only when the citizen says it is really fixed. The same figure, at different sizes, is the journey band on the home screen, the status column in the officer queue, the people-dot row and the brand mark. The world is a red-oxide floor field with rice-white line work, laid over a limewash ground, with four flat pigments (turmeric, indigo, leaf, kumkum) that each carry one meaning.\n\nThe system is built for a low-literacy citizen on a cheap phone, so state is carried by colour, drawn icon, number and spoken line together, never by reading alone. Hierarchy comes from scale contrast: the complaint number and the people count are set huge in condensed numerals, and almost everything else stays small and quiet. Every surface is flat. Regions are flat fields of colour separated by hairline rules or a 2px oxide edge; nothing floats on a shadow and nothing is glass or gradient.\n\nThe category default it rejects is the grey civic screen with a blue stepper and white cards, and it must never read as a government portal.",
+    "keyCharacteristics": [
+      "Red-oxide header and journey band; limewash ground; paper for content containers.",
+      "One drawn line (the kolam) as the signature, reused at every scale.",
+      "Colour is semantic: each pigment means one family of states.",
+      "Condensed, extra-bold display numerals for the numbers that matter.",
+      "Bilingual labels: the citizen's language first, English beneath or beside.",
+      "Authored 24px stroke icons, never emoji."
+    ],
+    "rules": [
+      {
+        "name": "The Earned Green Rule",
+        "body": "Leaf means the citizen has confirmed the fix. It does not mean \"good\", \"safe\" or \"high score\". If the citizen has not said \"haan, ho gaya\", nothing on the screen is leaf.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Meaning Per Pigment Rule",
+        "body": "Oxide registers and confirms; turmeric is your voice (and escalation); indigo is Awaaz's voice (and waiting on you); kumkum is open, urgent, recording. A new use of a pigment must fit its existing meaning.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flat Field Rule",
+        "body": "Colour is applied as flat fields and solid strokes. No gradients, no glass, no translucent overlays as surfaces.",
+        "section": "colors"
+      },
+      {
+        "name": "The Scale Contrast Rule",
+        "body": "The numbers a citizen must hold on to (their complaint code, how many people are with them) are huge; everything around them is small. Do not add mid-sized headings to bridge the gap.",
+        "section": "typography"
+      },
+      {
+        "name": "The Bilingual Label Rule",
+        "body": "A visible label pairs the local language (first, heavier) with English (after a middle dot, or beneath, lighter and fainter). When the UI language is English, the English line is dropped, not duplicated.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Separate with a 1px rule or a 2px oxide edge. If a surface needs to stand out, change its field colour, not its elevation.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep leaf for citizen-verified fixed only: the closed loop, the fixed badge and count, and the \"haan, ho gaya\" button.",
+      "Do use oxide for the actions that register and confirm, with deep oxide on hover.",
+      "Do make turmeric the mic and the voice-adding actions, and the escalated state; set text on turmeric tint in turmeric ink.",
+      "Do use indigo whenever Awaaz speaks or is waiting on the citizen.",
+      "Do use kumkum for open, urgent, recording and reopen.",
+      "Do set the complaint number and people count as condensed extra-bold tabular numerals, much larger than anything around them.",
+      "Do pair every visible label with English: local language first and heavier, English after a middle dot or on the line below in faint ink.",
+      "Do show progress with the journey kolam, at whatever size the surface needs, and close it only on the citizen's confirmation.",
+      "Do separate regions with flat fields, 1px rule hairlines and 2px oxide edges.",
+      "Do draw icons from the 24px stroke family and give every state an icon or colour as well as words."
+    ],
+    "donts": [
+      "Don't use leaf for \"good\", \"safe\", \"high score\" or \"officer marked resolved\".",
+      "Don't use gradients, glass, blur or shadow as depth.",
+      "Don't use emoji as icons, or mix in a second icon set.",
+      "Don't introduce a grey ground, a blue stepper or white floating cards; the category default and the government-portal look are what this world refuses.",
+      "Don't uppercase or letter-space labels; they stay in sentence case at 11 to 13px.",
+      "Don't set body or label text in raw turmeric on a light ground."
+    ]
+  }
+}

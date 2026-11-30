@@ -1,0 +1,17 @@
+services:
+  awaaz:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # All optional. The app starts and works without them.
+      - SARVAM_API_KEY=${SARVAM_API_KEY:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      - AWAAZ_DATA=${AWAAZ_DATA:-}
+    volumes:
+      - awaaz-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  awaaz-data:

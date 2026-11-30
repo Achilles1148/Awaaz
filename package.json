@@ -1,0 +1,28 @@
+{
+  "name": "awaaz",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Awaaz: voice-first grievance reporting for India",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "import:bbmp": "node scripts/import-bbmp.mjs",
+    "fetch:photos": "node scripts/fetch-demo-photos.mjs"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  }
+}

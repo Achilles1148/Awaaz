@@ -1,0 +1,12 @@
+node_modules
+.next
+.env
+.env.local
+data/*.json
+data/media/
+!data/.gitkeep
+*.tsbuildinfo
+next-env.d.ts
+
+# source bundle delivered by Claude
+*.tar.gz

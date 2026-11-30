@@ -1,0 +1,32 @@
+{
+  "/demo/garbage-1.jpg": {
+    "author": "Sumaira Abdulali",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_burning_roadside_garbage_dump_at_Panvel_Naka_near_Mumbai.jpg",
+    "title": "A burning roadside garbage dump at Panvel Naka near Mumbai.jpg"
+  },
+  "/demo/garbage-2.jpg": {
+    "author": "McKay Savage from London, UK",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:India_-_Sights_%26_Culture_-_Common_garbage_dump_outside_a_temple_(2566331277).jpg",
+    "title": "India - Sights & Culture - Common garbage dump outside a temple (2566331277).jpg"
+  },
+  "/demo/garbage-cleared.jpg": {
+    "author": "Timothy A. Gonsalves",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tree_Garbage_Road_Mysore_Jul24_A7CR_01973.jpg",
+    "title": "Tree Garbage Road Mysore Jul24 A7CR 01973.jpg"
+  },
+  "/demo/pothole-1.jpg": {
+    "author": "Gangaasoonu",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roads_deformed_T_munnekollala_Bengaluru_2.jpg",
+    "title": "Roads deformed T munnekollala Bengaluru 2.jpg"
+  },
+  "/demo/pothole-2.jpg": {
+    "author": "McKay Savage from London, UK",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:India_-_Chennai_-_Monsoon_-_06_(3059058000).jpg",
+    "title": "India - Chennai - Monsoon - 06 (3059058000).jpg"
+  }
+}
